@@ -3,3 +3,23 @@
 https://git-scm.com/
 ## maven telepítése
 https://maven.apache.org/install.html
+## git eye
+telepítsük a git eye klienst. 
+![](https://github.com/ktzix/killer-sokoban/blob/master/doc/gitEye1.PNG)
+step 2
+clone URI
+URI : https://github.com/ktzix/killer-sokoban.git
+username : felhasználónév
+password : jelszó
+next
+directory kiválasztása
+finish
+
+https://www.collab.net/downloads/giteye
+## eclipse beállítás
+help -> eclipse marketplace -> eGit git integration for eclipse plugin telepítése
+help -> eclipse marketplace -> m2e maven plugin telepítése
+### maven projekt hozzáadása
+file -> import -> existing maven project -> next
+root directory: a gitEye kliensben megadott könyvtárat válasszuk ki
+pom.xml kiválasztása -> finish
