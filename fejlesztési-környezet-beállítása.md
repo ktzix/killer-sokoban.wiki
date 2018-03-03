@@ -7,11 +7,14 @@ https://maven.apache.org/install.html
 telepítsük a git eye klienst. 
 ![](https://github.com/ktzix/killer-sokoban/blob/master/doc/gitEye1.PNG)
 step 2
+![](https://github.com/ktzix/killer-sokoban/blob/master/doc/gitEye2.PNG)
 clone URI
+![](https://github.com/ktzix/killer-sokoban/blob/master/doc/gitEye3.PNG)
 URI : https://github.com/ktzix/killer-sokoban.git
 username : felhasználónév
 password : jelszó
 next
+![](https://github.com/ktzix/killer-sokoban/blob/master/doc/gitEye4.PNG)
 directory kiválasztása
 finish
 
