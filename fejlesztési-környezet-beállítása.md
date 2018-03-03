@@ -1,6 +1,7 @@
 # fejlesztési környezet beállítása
 ## git telepítése 
 https://git-scm.com/
+githubra regisztrálni
 ## maven telepítése
 https://maven.apache.org/install.html
 ## git eye
@@ -20,7 +21,10 @@ finish
 
 https://www.collab.net/downloads/giteye
 ## eclipse beállítás
+(intelijIDEA ban sokkal egyszerűbb minden, de ki mit szeret)
+
 help -> eclipse marketplace -> eGit git integration for eclipse plugin telepítése
+
 help -> eclipse marketplace -> m2e maven plugin telepítése
 ### maven projekt hozzáadása
 file -> import -> existing maven project -> next
