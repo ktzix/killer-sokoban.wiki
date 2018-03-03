@@ -24,8 +24,23 @@ file -> import -> existing maven project -> next
 root directory: a gitEye kliensben megadott könyvtárat válasszuk ki
 pom.xml kiválasztása -> finish
 ## git
+aktuális állapot a könyvtárban
 ```bash
 git status
 ```
- aktuális állapot a könyvtárban 
+változások hozzáadása staging area hoz (staging areaban található fájlok kerülnek bele a következő commitba)
+```bash
 git add --all 
+```
+változások commitálása
+```bash
+git commit -m"sajat commit üzenetem" 
+```
+változások feltöltése távoli repositoryra(FIGYELEM! git push előtt mindig git pull!!!!!!!!!!!!!!!!!!!!!!)
+```bash
+git push 
+```
+távoli szerverről letölti a változásokat
+```bash
+git pull
+```
