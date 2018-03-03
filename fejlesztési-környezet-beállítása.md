@@ -23,3 +23,9 @@ help -> eclipse marketplace -> m2e maven plugin telepítése
 file -> import -> existing maven project -> next
 root directory: a gitEye kliensben megadott könyvtárat válasszuk ki
 pom.xml kiválasztása -> finish
+## git
+```bash
+git status
+```
+ aktuális állapot a könyvtárban 
+git add --all 
